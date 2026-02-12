@@ -1,0 +1,65 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <title>Room Light On/Off</title>  
+    <link rel="stylesheet" href="style.css">  
+</head>  <body id="body">  <div class="room">  
+    <img id="bulb" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="Bulb">  
+    <br>  
+    <button class="on-btn" onclick="lightOn()">Turn ON</button>  
+    <button class="off-btn" onclick="lightOff()">Turn OFF</button>  
+</div>  
+
+<script src="script.js"></script>
+
+</body>  
+</html>  
+body {  
+    margin: 0;  
+    height: 100vh;  
+    display: flex;  
+    justify-content: center;  
+    align-items: center;  
+    transition: 0.5s;  
+    background-color: black; /* Light OFF by default */  
+    font-family: Arial, sans-serif;  
+}  .room {
+text-align: center;
+color: white;
+}
+
+img {
+width: 200px;
+margin-bottom: 20px;
+}
+
+button {
+padding: 10px 20px;
+font-size: 16px;
+border: none;
+cursor: pointer;
+border-radius: 5px;
+margin: 5px;
+}
+
+.on-btn {
+background-color: yellow;
+}
+
+.off-btn {
+background-color: gray;
+color: white;
+}
+function lightOn() {
+document.getElementById("bulb").src =
+"https://www.w3schools.com/js/pic_bulbon.gif";
+document.getElementById("body").style.backgroundColor = "#fff8b3";
+}
+
+function lightOff() {
+document.getElementById("bulb").src =
+"https://www.w3schools.com/js/pic_bulboff.gif";
+document.getElementById("body").style.backgroundColor = "black";
+}
+
+Give me a this project repository name
